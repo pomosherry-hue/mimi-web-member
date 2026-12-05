@@ -4922,6 +4922,10 @@ const locked = {}; // path -> true
 
 function clean(p) { return String(p || '').replace(/^\//, ''); }
 function base() { return W.MEDIA_BASE || ''; }
+// 腾讯云存储在这台设备上打不开过一次（比如在国外），之后直接用 GitHub Pages 备份，不再每次等 6 秒
+let primaryDown = false;
+try { primaryDown = sessionStorage.getItem('mimi_primary_down') === '1'; } catch (e) { /* ignore */ }
+function liveBase() { return primaryDown && W.FALLBACK_BASE ? W.FALLBACK_BASE : base(); }
 
 // 哪一集、是不是要兑换码的视频
 function episodeOfPath(path) {
@@ -4942,7 +4946,7 @@ function kidsColor(path) {
 
 function publicUrl(path) {
   const p = clean(path);
-  return kidsColor(p) || (base() ? base() + p : '');
+  return kidsColor(p) || (liveBase() ? liveBase() + p : '');
 }
 
 function get(path) {
@@ -4992,6 +4996,8 @@ function cloudMode() { return true; }
 // 运行壳在图片/视频/音频打不开时调用：改用 GitHub Pages 上的备份
 window.MP_FALLBACK = function (url) {
   if (!url || !W.FALLBACK_BASE || !base() || url.indexOf(base()) !== 0) return '';
+  primaryDown = true;
+  try { sessionStorage.setItem('mimi_primary_down', '1'); } catch (e) { /* ignore */ }
   return W.FALLBACK_BASE + url.slice(base().length);
 };
 
