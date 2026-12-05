@@ -6,6 +6,7 @@
   var MP = window.__MP__;
   var morphdom = window.morphdom;
   var NAV_H = 44;
+  var STALL_MS = 6000;
 
   // ---------------- 模块（CommonJS） ----------------
   var cache = {};
@@ -199,7 +200,8 @@
     if (tag === 'image') {
       var mode = v('mode') || 'scaleToFill';
       var src = v('src');
-      if (typeof src === 'string' && /^\/[^/]/.test(src)) src = src.slice(1); // 小程序里的 /images/… 换成网站里的相对路径
+      if (typeof src === 'string' && /^\/[^/]/.test(src)) src = src.slice(1);
+      if (src && fellBack[src]) src = fellBack[src]; // 小程序里的 /images/… 换成网站里的相对路径
       cls += ' wx-image wx-mode-' + mode;
       if (mode === 'widthFix') style += ';height:auto';
       if (mode === 'heightFix') style += ';width:auto';
@@ -219,7 +221,9 @@
     }
     if (tag === 'video') {
       cls += ' wx-video';
-      attrs += ' src="' + esc(v('src') || '') + '" playsinline webkit-playsinline controls preload="metadata"';
+      var vsrc = v('src') || '';
+      if (vsrc && fellBack[vsrc]) vsrc = fellBack[vsrc];
+      attrs += ' src="' + esc(vsrc) + '" playsinline webkit-playsinline controls preload="metadata"';
       if (a.poster) attrs += ' poster="' + esc(v('poster') || '') + '"';
       if (a.autoplay !== undefined && v('autoplay') !== false) attrs += ' data-autoplay="1"';
       var fit = v('object-fit') || 'contain';
@@ -400,6 +404,15 @@
         }
       }
     });
+    Array.prototype.forEach.call(root.querySelectorAll('video'), function (v) {
+      var s = v.getAttribute('src');
+      if (!s || v.__watch === s) return;
+      v.__watch = s;
+      // 6 秒还没出画面（iPhone 有时不报错，只是一直转圈）就改用备用地址
+      setTimeout(function () {
+        if (v.isConnected && v.getAttribute('src') === s && v.readyState < 2) fallbackMedia(v);
+      }, STALL_MS);
+    });
     Array.prototype.forEach.call(root.querySelectorAll('video[data-autoplay="1"]'), function (v) {
       if (v.__autoTried === v.getAttribute('src')) return;
       v.__autoTried = v.getAttribute('src');
@@ -553,11 +566,12 @@
   document.addEventListener('error', function (e) {
     if (e.target.tagName === 'IMG') fallbackMedia(e.target);
   }, true);
+  var fellBack = {}; // 打不开的地址 -> 备用地址（重新渲染时直接用备用的）
   function fallbackMedia(el) {
     var src = el.getAttribute('src') || '';
     var f = window.MP_FALLBACK && window.MP_FALLBACK(src);
-    if (f && f !== src && !el.__fell) {
-      el.__fell = true;
+    if (f && f !== src && !fellBack[src]) {
+      fellBack[src] = f;
       el.setAttribute('src', f);
       if (el.tagName === 'VIDEO') { el.load(); tryPlay(el); }
       return true;
@@ -647,6 +661,12 @@
       set: function (v) {
         a.__src = v; a.__fell = false;
         a.src = v;
+        setTimeout(function () {
+          if (a.__src === v && !a.__fell && a.readyState < 2 && !a.paused) {
+            var f = window.MP_FALLBACK && window.MP_FALLBACK(v);
+            if (f) { a.__fell = true; a.src = f; tryPlay(a); }
+          }
+        }, STALL_MS);
         if (startTime) { var st = startTime; a.addEventListener('loadedmetadata', function h() { a.removeEventListener('loadedmetadata', h); try { a.currentTime = st; } catch (e) {} }); }
         if (single || autoplay) tryPlay(a);
       }
