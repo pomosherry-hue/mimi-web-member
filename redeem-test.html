@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>兑换码连接测试</title>
+<style>
+  body { font-family: -apple-system, "PingFang SC", sans-serif; max-width: 640px; margin: 24px auto; padding: 0 16px; color: #3B2A1A; background: #FFF8EC; }
+  h1 { font-size: 22px; }
+  input { font-size: 18px; padding: 10px; width: 100%; box-sizing: border-box; border: 1px solid #d9c7a8; border-radius: 8px; }
+  button { margin-top: 12px; font-size: 18px; padding: 10px 20px; border-radius: 8px; border: 0; background: #F4C542; color: #3B2A1A; font-weight: 700; }
+  ol { padding-left: 20px; }
+  li { margin: 10px 0; line-height: 1.5; }
+  .ok { color: #2E7D32; font-weight: 700; }
+  .bad { color: #C62828; font-weight: 700; }
+  .detail { display: block; font-size: 13px; color: #6B5539; word-break: break-all; }
+  .hint { font-size: 14px; color: #6B5539; }
+</style>
+</head>
+<body>
+<h1>兑换码连接测试</h1>
+<p class="hint">一步一步检查网站能不能连上云开发（环境 cloud1-d2guejnqud92f5860）。点「开始测试」，把结果截图就行。不填码也能测前三步。</p>
+<input id="code" placeholder="可以填一个 MW 开头的码（不填也行）" autocomplete="off">
+<button id="go" type="button">开始测试</button>
+<ol id="out"></ol>
+<script src="https://static.cloudbase.net/cloudbase-js-sdk/2.22.0/cloudbase.full.js"></script>
+<script>
+(function () {
+  var ENV = 'cloud1-d2guejnqud92f5860';
+  var out = document.getElementById('out');
+  function step(title, ok, detail) {
+    var li = document.createElement('li');
+    var head = document.createElement('span');
+    head.className = ok ? 'ok' : 'bad';
+    head.textContent = (ok ? '✓ ' : '✗ ') + title;
+    li.appendChild(head);
+    if (detail) {
+      var d = document.createElement('span');
+      d.className = 'detail';
+      d.textContent = detail;
+      li.appendChild(d);
+    }
+    out.appendChild(li);
+  }
+  function msg(e) {
+    if (!e) return '';
+    var parts = [e.code, e.message, e.msg, e.errMsg].filter(Boolean);
+    try { if (!parts.length) parts.push(JSON.stringify(e)); } catch (x) { parts.push(String(e)); }
+    return parts.join(' · ');
+  }
+  function deviceId() {
+    var id = '';
+    try { id = localStorage.getItem('mimi_device_id') || ''; } catch (e) {}
+    return id || 'test-device';
+  }
+  document.getElementById('go').addEventListener('click', function () {
+    out.textContent = '';
+    step('网址', true, location.host + '（云开发的安全域名里要有 pomosherry-hue.github.io）');
+    if (!window.cloudbase) {
+      step('第 1 步：加载云开发的网页工具', false, '没有加载成功。可能是网络拦了 static.cloudbase.net，换个网络或关掉广告拦截再试。');
+      return;
+    }
+    step('第 1 步：加载云开发的网页工具', true);
+    var app, auth;
+    try {
+      app = cloudbase.init({ env: ENV });
+      auth = app.auth({ persistence: 'local' });
+    } catch (e) {
+      step('第 2 步：连接环境', false, msg(e));
+      return;
+    }
+    Promise.resolve(auth.getLoginState ? auth.getLoginState() : null).then(function (st) {
+      if (st) return st;
+      if (auth.signInAnonymously) return auth.signInAnonymously();
+      return auth.anonymousAuthProvider().signIn();
+    }).then(function () {
+      step('第 2 步：匿名登录', true);
+      var code = String(document.getElementById('code').value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+      return app.callFunction({ name: 'redeem', data: { code: code || 'TEST', deviceId: deviceId(), episodeId: '' } }).then(function (res) {
+        var r = (res && res.result) || {};
+        step('第 3 步：调用云函数 redeem', true, '云函数有回应。');
+        if (!code) {
+          step('第 4 步：检查兑换码', true, '没有填码，跳过。云函数回答：' + (r.message || r.code || JSON.stringify(r)));
+        } else if (r.ok) {
+          step('第 4 步：检查兑换码', true, '这个码能用。到期：' + (r.memberExpiresAt ? new Date(r.memberExpiresAt).toLocaleDateString() : '—'));
+        } else {
+          step('第 4 步：检查兑换码', false, (r.code || '') + ' · ' + (r.message || '') + (r.code === 'NOT_FOUND' ? '（数据库 redeem_codes 里没有这个码：.jsonl 还没导入，或导错了集合）' : ''));
+        }
+      }, function (e) {
+        var m = msg(e);
+        var why = /FUNCTION_NOT_FOUND|not found|不存在/i.test(m) ? '（云函数 redeem 还没有部署到这个环境）'
+          : /PERMISSION|permission|权限/i.test(m) ? '（云函数不允许网页调用：看「云函数 → 权限设置」）' : '';
+        step('第 3 步：调用云函数 redeem', false, m + why);
+      });
+    }, function (e) {
+      var m = msg(e);
+      var why = /domain|origin|域名|来源|CORS/i.test(m) ? '（安全域名里没有 pomosherry-hue.github.io）'
+        : /anonymous|匿名|not enabled|disabled|PROVIDER/i.test(m) ? '（匿名登录没有打开）' : '（多半是匿名登录没打开，或安全域名没加）';
+      step('第 2 步：匿名登录', false, m + why);
+    });
+  });
+})();
+</script>
+</body>
+</html>
