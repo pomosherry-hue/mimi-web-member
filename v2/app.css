@@ -505,3 +505,4 @@ button.reset::after{ border: none; }
 .p-pages-words-words .row{ padding: 0 14px 12px; display: flex; justify-content: space-between; align-items: baseline; }
 .p-pages-words-words .w-zh{ font-size: 16px; font-weight: 700; }
 .p-pages-words-words .ipa{ font-size: 13px; color: #6B5539; }
+.vip, .vip-tag { display: none !important; }

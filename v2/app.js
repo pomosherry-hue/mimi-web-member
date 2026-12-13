@@ -51,7 +51,7 @@ module.exports = {
 
 };
 window.__MP__.modules["config"] = function (require, module, exports) {
-module.exports = Object.assign(require('./config__mp'), {"AUDIO_ONLY": false, "CLOUD_ENV": "cloud1-d2guejnqud92f5860", "MEDIA_BASE": "https://cloud1-d2guejnqud92f5860.storage.tcloudbase.com/"});
+module.exports = Object.assign(require('./config__mp'), {"AUDIO_ONLY": true, "CLOUD_ENV": "cloud1-d2guejnqud92f5860", "MEDIA_BASE": "https://cloud1-d2guejnqud92f5860.storage.tcloudbase.com/"});
 };
 window.__MP__.modules["custom-tab-bar/index"] = function (require, module, exports) {
 Component({
@@ -5912,6 +5912,12 @@ function state() {
     app.globalData.member = { loaded: false, memberUntil: 0, lastSource: '', trialUsed: true, plans: [], pay: { enabled: false } };
   }
   const s = app.globalData.member;
+  if (W.ALL_FREE) { // 暂时不用兑换码：人人都能看全集
+    s.memberUntil = Date.now() + 365 * 86400000;
+    s.lastSource = 'free';
+    s.loaded = true;
+    return s;
+  }
   const code = ls(LS_CODE);
   const exp = Number(ls(LS_EXPIRES)) || 0;
   // 有码、还没到期就算会员（第一次兑换后才知道到期日；不知道时先当作一年）
@@ -5972,6 +5978,7 @@ function checkResult(r) {
 let pending = null;
 function refresh(force) {
   const s = state();
+  if (W.ALL_FREE) return Promise.resolve(s);
   const code = ls(LS_CODE);
   if (!code) { s.loaded = true; return Promise.resolve(s); }
   if (Number(ls(LS_EXPIRES)) && Date.now() > Number(ls(LS_EXPIRES))) { forget(); return Promise.resolve(state()); }
