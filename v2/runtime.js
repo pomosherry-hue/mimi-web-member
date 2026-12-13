@@ -785,6 +785,61 @@
         exitFullScreen: function () { if (document.exitFullscreen) document.exitFullscreen(); }
       };
     },
+    // 网络请求：用 fetch 实现 wx.request。云开发的网页工具（兑换码云函数）看到这里有 wx，会按小程序方式发请求，必须真的能发出去。
+    request: function (o) {
+      o = o || {};
+      var method = String(o.method || 'GET').toUpperCase();
+      var url = o.url || '';
+      var headers = {};
+      var h = o.header || {};
+      Object.keys(h).forEach(function (k) { if (h[k] != null) headers[k] = String(h[k]); });
+      var ctKey = Object.keys(headers).filter(function (k) { return k.toLowerCase() === 'content-type'; })[0];
+      var ct = ctKey ? headers[ctKey].toLowerCase() : '';
+      var body;
+      var data = o.data;
+      if (data != null && data !== '') {
+        if (method === 'GET' || method === 'HEAD') {
+          if (typeof data === 'object') {
+            var qs = Object.keys(data).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(typeof data[k] === 'object' ? JSON.stringify(data[k]) : data[k]); }).join('&');
+            if (qs) url += (url.indexOf('?') < 0 ? '?' : '&') + qs;
+          } else {
+            url += (url.indexOf('?') < 0 ? '?' : '&') + String(data);
+          }
+        } else if (typeof data === 'string' || data instanceof ArrayBuffer) {
+          body = data;
+        } else if (ct.indexOf('application/x-www-form-urlencoded') >= 0) {
+          body = Object.keys(data).map(function (k) { return encodeURIComponent(k) + '=' + encodeURIComponent(data[k]); }).join('&');
+        } else {
+          body = JSON.stringify(data);
+          if (!ctKey) headers['content-type'] = 'application/json';
+        }
+      }
+      var ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+      var timer = null;
+      var finished = false;
+      function finish(ok, res) {
+        if (finished) return;
+        finished = true;
+        if (timer) clearTimeout(timer);
+        if (ok && o.success) o.success(res);
+        if (!ok && o.fail) o.fail(res);
+        if (o.complete) o.complete(res);
+      }
+      if (ctrl && o.timeout) timer = setTimeout(function () { if (!finished) { ctrl.abort(); finish(false, { errMsg: 'request:fail timeout' }); } }, o.timeout);
+      fetch(url, { method: method, headers: headers, body: body, signal: ctrl ? ctrl.signal : undefined, credentials: 'omit' }).then(function (r) {
+        var hdr = {};
+        r.headers.forEach(function (v, k) { hdr[k] = v; });
+        var wantBuffer = o.responseType === 'arraybuffer';
+        return (wantBuffer ? r.arrayBuffer() : r.text()).then(function (t) {
+          var d = t;
+          if (!wantBuffer && o.dataType !== 'text' && o.dataType !== '其他') { try { d = JSON.parse(t); } catch (e) { d = t; } }
+          finish(true, { data: d, statusCode: r.status, header: hdr, cookies: [], errMsg: 'request:ok' });
+        });
+      }).catch(function (e) {
+        finish(false, { errMsg: 'request:fail ' + (e && e.message || e) });
+      });
+      return { abort: function () { if (ctrl) ctrl.abort(); if (!finished) finish(false, { errMsg: 'request:fail abort' }); }, onHeadersReceived: function () {}, offHeadersReceived: function () {} };
+    },
     requestPayment: function (o) { var r = { errMsg: 'requestPayment:fail 网页版不支持' }; if (o.fail) o.fail(r); if (o.complete) o.complete(r); return Promise.reject(r); },
     vibrateShort: function () { if (navigator.vibrate) navigator.vibrate(15); },
     pageScrollTo: function (o) { var top = stack[stack.length - 1]; if (top) top.__el.scrollTo({ top: o.scrollTop || 0, behavior: 'smooth' }); return done(o); },
