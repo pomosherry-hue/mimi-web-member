@@ -1,4 +1,4 @@
-// 前端测试：用 jsdom 打开 index.html / play.html，假的 cloudbase SDK
+// 前端测试：用 jsdom 打开 index-old.html / play.html，假的 cloudbase SDK
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
@@ -41,7 +41,7 @@ function open(page, query, handler, opts) {
   w.cloudbase = fakeCloudbase(handler || (() => ({ ok: false, code: 'NOT_FOUND', message: 'x' })), log);
   if (opts.code) w.localStorage.setItem('mimi_redeem_code', opts.code);
   if (opts.expiresAt != null) w.localStorage.setItem('mimi_member_expires_at', String(opts.expiresAt));
-  const list = SCRIPTS.concat(page === 'index.html' ? ['js/home.js'] : ['js/play.js']);
+  const list = SCRIPTS.concat(page === 'index-old.html' ? ['js/home.js'] : ['js/play.js']);
   list.forEach((f) => w.eval(fs.readFileSync(path.join(SITE, f), 'utf8')));
   return { w, log, doc: w.document };
 }
@@ -59,7 +59,7 @@ function okHandler(data) {
 }
 
 test('media helpers: member videos have no public/cloud/GitHub URL; free ones unchanged', () => {
-  const { w } = open('index.html', '', null);
+  const { w } = open('index-old.html', '', null);
   const M = w.MIMI;
   const cat = w.MIMI_CATALOG;
   const ep1 = M.findEpisode(cat, '01-red');
@@ -81,7 +81,7 @@ test('media helpers: member videos have no public/cloud/GitHub URL; free ones un
 });
 
 test('home page: lock badges on episodes 4–13 only', () => {
-  const { doc } = open('index.html', '', null);
+  const { doc } = open('index-old.html', '', null);
   const cards = [...doc.querySelectorAll('.card')];
   const mimi = cards.filter((c) => /id=\d\d-/.test(c.getAttribute('href')));
   assert.equal(mimi.length, 13);
