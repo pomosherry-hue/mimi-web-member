@@ -443,6 +443,8 @@
     if (top) call(top, 'onHide');
     stack.push(inst);
     call(inst, 'onLoad', query);
+    // onLoad 里已经 redirectTo 走了（比如分享链接打开的是要兑换码的集）：这一页不用再画出来，否则会盖在会员页上面
+    if (stack.indexOf(inst) < 0) return inst;
     renderPage(inst);
     showPage(inst);
     call(inst, 'onShow');
@@ -728,6 +730,7 @@
       var top = stack.pop();
       if (top) closePage(top);
       openPage(u.route, u.query);
+      try { history.replaceState({ depth: stack.length }, '', '#' + u.route + qs(u.query)); } catch (e) { /* ignore */ }
       return done(o);
     },
     navigateBack: function (o) {
