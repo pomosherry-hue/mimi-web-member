@@ -3429,225 +3429,1073 @@ module.exports = [
     "game": true
   },
   {
-    "id": "coco-04",
+    "id": "coco-03",
     "series": "coco-chameleon",
     "unit": "集",
-    "no": 4,
+    "no": 3,
     "color": {
-      "en": "Brown and Gray",
+      "en": "Brown or Gray",
       "zh": "棕和灰",
-      "hex": "#8F5A2A"
+      "hex": "#8B5A2B"
     },
     "title": {
-      "en": "Brown and Gray!",
-      "zh": "棕色和灰色！"
+      "en": "Brown or Gray?",
+      "zh": "棕色还是灰色？"
     },
     "landscape": true,
-    "duration": 122.04,
+    "duration": 76.4,
     "video": "",
     "videoWide": "",
-    "audio": "series/coco-chameleon/04-brown-gray/song/song_coco04.mp3",
-    "cover": "series/coco-chameleon/04-brown-gray/images/cover.jpg",
-    "poster": "series/coco-chameleon/04-brown-gray/images/cover.jpg",
+    "audio": "series/coco-chameleon/03-brown-or-gray/song/song_coco03.mp3",
+    "cover": "series/coco-chameleon/03-brown-or-gray/images/cover.jpg",
+    "poster": "series/coco-chameleon/03-brown-or-gray/images/cover.jpg",
     "lyrics": [
       {
-        "start": 2.0,
-        "end": 6.0,
-        "en": "Hi! I'm Coco!",
-        "zh": "你好！我是 Coco！"
+        "start": 1.8,
+        "end": 10.2,
+        "en": "Brown or gray? Brown or gray?",
+        "zh": "棕色还是灰色？"
       },
       {
-        "start": 6.0,
-        "end": 15.0,
-        "en": "In the forest, Coco is green!",
-        "zh": "在树林里，Coco 是绿色的！"
+        "start": 10.2,
+        "end": 18.0,
+        "en": "Brown bear, brown bear, grr-grr!",
+        "zh": "棕熊，棕熊，嗷嗷！"
       },
       {
-        "start": 16.6,
-        "end": 22.8,
-        "en": "Climb, climb, Coco can change!",
-        "zh": "爬呀爬，Coco 会变色！"
+        "start": 18.0,
+        "end": 22.0,
+        "en": "Coco is brown!",
+        "zh": "Coco 是棕色！"
       },
       {
-        "start": 22.8,
-        "end": 29.3,
-        "en": "What color now?",
-        "zh": "现在是什么颜色？"
-      },
-      {
-        "start": 30.7,
-        "end": 37.1,
-        "en": "Coco on the tree, Coco is brown!",
-        "zh": "Coco 爬上树干，Coco 是棕色的！"
-      },
-      {
-        "start": 37.1,
-        "end": 40.8,
+        "start": 22.0,
+        "end": 26.1,
         "en": "Is Coco gray?",
         "zh": "Coco 是灰色吗？"
       },
       {
-        "start": 40.9,
-        "end": 46.4,
-        "en": "No, no! Coco is brown!",
-        "zh": "不是！是棕色！"
+        "start": 26.1,
+        "end": 30.2,
+        "en": "No! Brown!",
+        "zh": "不是！棕色！"
       },
       {
-        "start": 46.4,
-        "end": 53.9,
-        "en": "Climb, climb, Coco can change!",
-        "zh": "爬呀爬，Coco 会变色！"
+        "start": 30.2,
+        "end": 38.1,
+        "en": "Brown or gray? Brown or gray?",
+        "zh": "棕色还是灰色？"
       },
       {
-        "start": 53.9,
-        "end": 61.5,
-        "en": "What color now?",
-        "zh": "现在是什么颜色？"
+        "start": 38.1,
+        "end": 46.2,
+        "en": "Gray elephant, gray elephant, to-roo!",
+        "zh": "灰小象，灰小象，嘟——！"
       },
       {
-        "start": 61.5,
-        "end": 68.2,
-        "en": "Coco on the rock, Coco is gray!",
-        "zh": "Coco 爬上石头，Coco 是灰色的！"
+        "start": 46.2,
+        "end": 50.2,
+        "en": "Coco is gray!",
+        "zh": "Coco 是灰色！"
       },
       {
-        "start": 68.2,
-        "end": 71.8,
+        "start": 50.2,
+        "end": 54.2,
         "en": "Is Coco brown?",
         "zh": "Coco 是棕色吗？"
       },
       {
-        "start": 71.8,
-        "end": 77.4,
-        "en": "No, no! Coco is gray!",
-        "zh": "不是！是灰色！"
+        "start": 54.2,
+        "end": 58.2,
+        "en": "No! Gray!",
+        "zh": "不是！灰色！"
       },
       {
-        "start": 78.4,
-        "end": 84.8,
-        "en": "Climb, climb, Coco can change!",
-        "zh": "爬呀爬，Coco 会变色！"
+        "start": 58.2,
+        "end": 66.0,
+        "en": "Brown or gray? Brown or gray?",
+        "zh": "棕色还是灰色？"
       },
       {
-        "start": 84.7,
-        "end": 92.0,
-        "en": "What color now?",
-        "zh": "现在是什么颜色？"
-      },
-      {
-        "start": 92.0,
-        "end": 99.7,
-        "en": "Back on the leaf, Coco is green again!",
-        "zh": "回到叶子上，Coco 又是绿色的！"
-      },
-      {
-        "start": 99.7,
-        "end": 105.2,
+        "start": 67.8,
+        "end": 74.0,
         "en": "What color is Coco?",
         "zh": "Coco 是什么颜色？"
-      },
-      {
-        "start": 105.2,
-        "end": 107.2,
-        "en": "GREEN!",
-        "zh": "绿色！"
       }
     ],
     "words": [
       {
-        "en": "brown",
-        "zh": "棕色",
-        "ipa": "/braʊn/",
-        "start": 30.7,
-        "end": 61.5,
-        "image": "series/coco-chameleon/04-brown-gray/images/card-brown.jpg"
-      },
-      {
-        "en": "tree",
-        "zh": "树",
-        "ipa": "/triː/",
-        "start": 30.7,
-        "end": 37.1,
-        "image": "series/coco-chameleon/04-brown-gray/images/word-tree.jpg",
+        "en": "bear",
+        "zh": "熊",
+        "ipa": "/ber/",
+        "start": 10.2,
+        "end": 18.0,
+        "image": "series/coco-chameleon/03-brown-or-gray/images/word-bear.jpg",
         "color": {
           "en": "Brown",
           "zh": "棕色",
-          "hex": "#8F5A2A"
+          "hex": "#8B5A2B"
+        }
+      },
+      {
+        "en": "brown",
+        "zh": "棕色",
+        "ipa": "/braʊn/",
+        "start": 18.0,
+        "end": 38.1,
+        "image": "series/coco-chameleon/03-brown-or-gray/images/card-brown.jpg"
+      },
+      {
+        "en": "elephant",
+        "zh": "大象",
+        "ipa": "/ˈel.ɪ.fənt/",
+        "start": 38.1,
+        "end": 46.2,
+        "image": "series/coco-chameleon/03-brown-or-gray/images/word-elephant.jpg",
+        "color": {
+          "en": "Gray",
+          "zh": "灰色",
+          "hex": "#9E9E9E"
         }
       },
       {
         "en": "gray",
         "zh": "灰色",
         "ipa": "/ɡreɪ/",
-        "start": 61.5,
-        "end": 92.0,
-        "image": "series/coco-chameleon/04-brown-gray/images/card-gray.jpg"
-      },
-      {
-        "en": "rock",
-        "zh": "石头",
-        "ipa": "/rɑːk/",
-        "start": 61.5,
-        "end": 68.2,
-        "image": "series/coco-chameleon/04-brown-gray/images/word-rock.jpg",
-        "color": {
-          "en": "Gray",
-          "zh": "灰色",
-          "hex": "#8A8A8A"
-        }
-      },
-      {
-        "en": "green",
-        "zh": "绿色",
-        "ipa": "/ɡriːn/",
-        "start": 92.0,
-        "end": 99.7,
-        "image": "series/coco-chameleon/04-brown-gray/images/card-green.jpg"
+        "start": 46.2,
+        "end": 67.8,
+        "image": "series/coco-chameleon/03-brown-or-gray/images/card-gray.jpg"
       }
     ],
     "spell": [
       {
-        "w": "brown",
-        "zh": "棕色",
-        "image": "series/coco-chameleon/04-brown-gray/images/card-brown.jpg",
-        "start": 30.7,
-        "end": 61.5,
-        "lyric": "Coco on the tree, Coco is brown!"
+        "w": "bear",
+        "zh": "熊",
+        "image": "series/coco-chameleon/03-brown-or-gray/images/word-bear.jpg",
+        "start": 10.2,
+        "end": 18.0,
+        "lyric": "Brown bear, brown bear, grr-grr!"
       },
       {
-        "w": "tree",
-        "zh": "树",
-        "image": "series/coco-chameleon/04-brown-gray/images/word-tree.jpg",
-        "start": 30.7,
-        "end": 37.1,
-        "lyric": "Coco on the tree, Coco is brown!"
+        "w": "brown",
+        "zh": "棕色",
+        "image": "series/coco-chameleon/03-brown-or-gray/images/card-brown.jpg",
+        "start": 18.0,
+        "end": 38.1,
+        "lyric": "Coco is brown!"
       },
       {
         "w": "gray",
         "zh": "灰色",
-        "image": "series/coco-chameleon/04-brown-gray/images/card-gray.jpg",
-        "start": 61.5,
-        "end": 92.0,
-        "lyric": "Coco on the rock, Coco is gray!"
-      },
-      {
-        "w": "rock",
-        "zh": "石头",
-        "image": "series/coco-chameleon/04-brown-gray/images/word-rock.jpg",
-        "start": 61.5,
-        "end": 68.2,
-        "lyric": "Coco on the rock, Coco is gray!"
-      },
-      {
-        "w": "green",
-        "zh": "绿色",
-        "image": "series/coco-chameleon/04-brown-gray/images/card-green.jpg",
-        "start": 92.0,
-        "end": 99.7,
-        "lyric": "Back on the leaf, Coco is green again!"
+        "image": "series/coco-chameleon/03-brown-or-gray/images/card-gray.jpg",
+        "start": 46.2,
+        "end": 67.8,
+        "lyric": "Coco is gray!"
       }
     ],
     "game": true
+  },
+  {
+    "id": "coco-04",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 4,
+    "color": {
+      "en": "Light and Dark Blue",
+      "zh": "浅蓝和深蓝",
+      "hex": "#1B3F8B"
+    },
+    "title": {
+      "en": "Light Blue or Dark Blue?",
+      "zh": "浅蓝还是深蓝？"
+    },
+    "landscape": true,
+    "duration": 98.6,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/04-light-dark-blue/song/song_coco04.mp3",
+    "cover": "series/coco-chameleon/04-light-dark-blue/images/cover.jpg",
+    "poster": "series/coco-chameleon/04-light-dark-blue/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 1.8,
+        "end": 15.7,
+        "en": "Light blue or dark blue? Light blue or dark blue?",
+        "zh": "浅蓝还是深蓝？"
+      },
+      {
+        "start": 15.7,
+        "end": 22.6,
+        "en": "Light blue sky, light blue sky, whoosh-whoosh!",
+        "zh": "浅蓝天空，浅蓝天空，呼——！"
+      },
+      {
+        "start": 22.6,
+        "end": 26.4,
+        "en": "Coco is light blue!",
+        "zh": "Coco 是浅蓝！"
+      },
+      {
+        "start": 26.4,
+        "end": 30.4,
+        "en": "Is Coco dark blue?",
+        "zh": "Coco 是深蓝吗？"
+      },
+      {
+        "start": 30.4,
+        "end": 37.3,
+        "en": "No! Light blue!",
+        "zh": "不是！浅蓝！"
+      },
+      {
+        "start": 37.3,
+        "end": 51.2,
+        "en": "Light blue or dark blue? Light blue or dark blue?",
+        "zh": "浅蓝还是深蓝？"
+      },
+      {
+        "start": 51.2,
+        "end": 58.4,
+        "en": "Dark blue ocean, dark blue ocean, splash-splash!",
+        "zh": "深蓝大海，深蓝大海，哗哗！"
+      },
+      {
+        "start": 58.4,
+        "end": 61.9,
+        "en": "Coco is dark blue!",
+        "zh": "Coco 是深蓝！"
+      },
+      {
+        "start": 61.9,
+        "end": 65.8,
+        "en": "Is Coco light blue?",
+        "zh": "Coco 是浅蓝吗？"
+      },
+      {
+        "start": 65.8,
+        "end": 72.4,
+        "en": "No! Dark blue!",
+        "zh": "不是！深蓝！"
+      },
+      {
+        "start": 72.4,
+        "end": 85.9,
+        "en": "Light blue or dark blue? Light blue or dark blue?",
+        "zh": "浅蓝还是深蓝？"
+      },
+      {
+        "start": 86.5,
+        "end": 95.3,
+        "en": "Light blue or dark blue?",
+        "zh": "浅蓝还是深蓝？"
+      }
+    ],
+    "words": [
+      {
+        "en": "sky",
+        "zh": "天空",
+        "ipa": "/skaɪ/",
+        "start": 15.7,
+        "end": 22.6,
+        "image": "series/coco-chameleon/04-light-dark-blue/images/word-sky.jpg",
+        "color": {
+          "en": "Light blue",
+          "zh": "浅蓝",
+          "hex": "#A9D3F5"
+        }
+      },
+      {
+        "en": "light blue",
+        "zh": "浅蓝",
+        "ipa": "/laɪt bluː/",
+        "start": 22.6,
+        "end": 51.2,
+        "image": "series/coco-chameleon/04-light-dark-blue/images/card-light-blue.jpg"
+      },
+      {
+        "en": "ocean",
+        "zh": "大海",
+        "ipa": "/ˈoʊ.ʃən/",
+        "start": 51.2,
+        "end": 58.4,
+        "image": "series/coco-chameleon/04-light-dark-blue/images/word-ocean.jpg",
+        "color": {
+          "en": "Dark blue",
+          "zh": "深蓝",
+          "hex": "#1B3F8B"
+        }
+      },
+      {
+        "en": "dark blue",
+        "zh": "深蓝",
+        "ipa": "/dɑːrk bluː/",
+        "start": 58.4,
+        "end": 86.5,
+        "image": "series/coco-chameleon/04-light-dark-blue/images/card-dark-blue.jpg"
+      }
+    ],
+    "spell": [
+      {
+        "w": "sky",
+        "zh": "天空",
+        "image": "series/coco-chameleon/04-light-dark-blue/images/word-sky.jpg",
+        "start": 15.7,
+        "end": 22.6,
+        "lyric": "Light blue sky, light blue sky, whoosh-whoosh!"
+      },
+      {
+        "w": "ocean",
+        "zh": "大海",
+        "image": "series/coco-chameleon/04-light-dark-blue/images/word-ocean.jpg",
+        "start": 51.2,
+        "end": 58.4,
+        "lyric": "Dark blue ocean, dark blue ocean, splash-splash!"
+      }
+    ],
+    "game": true
+  },
+  {
+    "id": "coco-05",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 5,
+    "color": {
+      "en": "Light and Dark Pink",
+      "zh": "浅粉和深粉",
+      "hex": "#D4457C"
+    },
+    "title": {
+      "en": "Light Pink or Dark Pink?",
+      "zh": "浅粉还是深粉？"
+    },
+    "landscape": true,
+    "duration": 66.2,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/05-light-dark-pink/song/song_coco05.mp3",
+    "cover": "series/coco-chameleon/05-light-dark-pink/images/cover.jpg",
+    "poster": "series/coco-chameleon/05-light-dark-pink/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 0.0,
+        "end": 7.4,
+        "en": "Light pink or dark pink? Light pink or dark pink?",
+        "zh": "浅粉还是深粉？"
+      },
+      {
+        "start": 7.4,
+        "end": 14.2,
+        "en": "Light pink pig, light pink pig, oink-oink!",
+        "zh": "浅粉小猪，浅粉小猪，哼哼！"
+      },
+      {
+        "start": 14.2,
+        "end": 17.7,
+        "en": "Coco is light pink!",
+        "zh": "Coco 是浅粉！"
+      },
+      {
+        "start": 17.7,
+        "end": 21.6,
+        "en": "Is Coco dark pink?",
+        "zh": "Coco 是深粉吗？"
+      },
+      {
+        "start": 21.6,
+        "end": 26.2,
+        "en": "No! Light pink!",
+        "zh": "不是！浅粉！"
+      },
+      {
+        "start": 26.2,
+        "end": 33.0,
+        "en": "Light pink or dark pink? Light pink or dark pink?",
+        "zh": "浅粉还是深粉？"
+      },
+      {
+        "start": 33.0,
+        "end": 39.3,
+        "en": "Dark pink pig, dark pink pig, oink-oink!",
+        "zh": "深粉小猪，深粉小猪，哼哼！"
+      },
+      {
+        "start": 39.3,
+        "end": 43.2,
+        "en": "Coco is dark pink!",
+        "zh": "Coco 是深粉！"
+      },
+      {
+        "start": 43.2,
+        "end": 47.3,
+        "en": "Is Coco light pink?",
+        "zh": "Coco 是浅粉吗？"
+      },
+      {
+        "start": 47.3,
+        "end": 51.8,
+        "en": "No! Dark pink!",
+        "zh": "不是！深粉！"
+      },
+      {
+        "start": 51.8,
+        "end": 58.3,
+        "en": "Light pink or dark pink? Light pink or dark pink?",
+        "zh": "浅粉还是深粉？"
+      },
+      {
+        "start": 58.9,
+        "end": 65.0,
+        "en": "Light pink or dark pink?",
+        "zh": "浅粉还是深粉？"
+      }
+    ],
+    "words": [
+      {
+        "en": "pig",
+        "zh": "小猪",
+        "ipa": "/pɪɡ/",
+        "start": 7.4,
+        "end": 14.2,
+        "image": "series/coco-chameleon/05-light-dark-pink/images/word-pig.jpg",
+        "color": {
+          "en": "Light pink",
+          "zh": "浅粉",
+          "hex": "#F8C8D8"
+        }
+      },
+      {
+        "en": "light pink",
+        "zh": "浅粉",
+        "ipa": "/laɪt pɪŋk/",
+        "start": 14.2,
+        "end": 39.3,
+        "image": "series/coco-chameleon/05-light-dark-pink/images/card-light-pink.jpg"
+      },
+      {
+        "en": "dark pink",
+        "zh": "深粉",
+        "ipa": "/dɑːrk pɪŋk/",
+        "start": 39.3,
+        "end": 58.9,
+        "image": "series/coco-chameleon/05-light-dark-pink/images/card-dark-pink.jpg"
+      }
+    ],
+    "spell": [
+      {
+        "w": "pig",
+        "zh": "小猪",
+        "image": "series/coco-chameleon/05-light-dark-pink/images/word-pig.jpg",
+        "start": 7.4,
+        "end": 14.2,
+        "lyric": "Light pink pig, light pink pig, oink-oink!"
+      }
+    ],
+    "game": true
+  },
+  {
+    "id": "coco-06",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 6,
+    "color": {
+      "en": "Light, Middle, Dark",
+      "zh": "浅·中·深",
+      "hex": "#5DAA3B"
+    },
+    "title": {
+      "en": "Light, Middle, Dark",
+      "zh": "最浅·中间·最深"
+    },
+    "landscape": true,
+    "duration": 86.7,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/06-light-middle-dark/song/song_coco06.mp3",
+    "cover": "series/coco-chameleon/06-light-middle-dark/images/cover.jpg",
+    "poster": "series/coco-chameleon/06-light-middle-dark/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 1.1,
+        "end": 11.8,
+        "en": "Light, middle, dark! Light, middle, dark!",
+        "zh": "最浅，中间，最深！"
+      },
+      {
+        "start": 11.8,
+        "end": 21.7,
+        "en": "Light green leaf, light green leaf, rustle-rustle!",
+        "zh": "浅绿叶子，浅绿叶子，沙沙！"
+      },
+      {
+        "start": 21.7,
+        "end": 26.0,
+        "en": "Coco is light green!",
+        "zh": "Coco 是浅绿！"
+      },
+      {
+        "start": 26.0,
+        "end": 30.1,
+        "en": "Is Coco dark green?",
+        "zh": "Coco 是深绿吗？"
+      },
+      {
+        "start": 30.1,
+        "end": 36.0,
+        "en": "No! Light green!",
+        "zh": "不是！浅绿！"
+      },
+      {
+        "start": 36.0,
+        "end": 45.3,
+        "en": "Light, middle, dark! Light, middle, dark!",
+        "zh": "最浅，中间，最深！"
+      },
+      {
+        "start": 45.3,
+        "end": 54.9,
+        "en": "Medium green leaf, medium green leaf, rustle-rustle!",
+        "zh": "中间绿叶子，中间绿叶子，沙沙！"
+      },
+      {
+        "start": 54.9,
+        "end": 59.4,
+        "en": "Coco is medium green!",
+        "zh": "Coco 是中间绿！"
+      },
+      {
+        "start": 59.4,
+        "end": 64.2,
+        "en": "Light, middle, or dark?",
+        "zh": "最浅，中间，还是最深？"
+      },
+      {
+        "start": 64.2,
+        "end": 67.1,
+        "en": "Middle!",
+        "zh": "中间！"
+      },
+      {
+        "start": 67.1,
+        "end": 76.4,
+        "en": "Light, middle, dark! Light, middle, dark!",
+        "zh": "最浅，中间，最深！"
+      },
+      {
+        "start": 76.4,
+        "end": 86.1,
+        "en": "Light, middle, or dark?",
+        "zh": "最浅，中间，还是最深？"
+      }
+    ],
+    "words": [
+      {
+        "en": "leaf",
+        "zh": "叶子",
+        "ipa": "/liːf/",
+        "start": 11.8,
+        "end": 21.7,
+        "image": "series/coco-chameleon/06-light-middle-dark/images/word-leaf.jpg",
+        "color": {
+          "en": "Light green",
+          "zh": "浅绿",
+          "hex": "#C5E6A6"
+        }
+      },
+      {
+        "en": "light green",
+        "zh": "浅绿",
+        "ipa": "/laɪt ɡriːn/",
+        "start": 21.7,
+        "end": 54.9,
+        "image": "series/coco-chameleon/06-light-middle-dark/images/card-light-green.jpg"
+      },
+      {
+        "en": "medium green",
+        "zh": "中间绿",
+        "ipa": "/ˈmiː.di.əm ɡriːn/",
+        "start": 54.9,
+        "end": 76.4,
+        "image": "series/coco-chameleon/06-light-middle-dark/images/card-medium-green.jpg"
+      }
+    ],
+    "spell": [
+      {
+        "w": "leaf",
+        "zh": "叶子",
+        "image": "series/coco-chameleon/06-light-middle-dark/images/word-leaf.jpg",
+        "start": 11.8,
+        "end": 21.7,
+        "lyric": "Light green leaf, light green leaf, rustle-rustle!"
+      }
+    ],
+    "game": true
+  },
+  {
+    "id": "coco-07",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 7,
+    "color": {
+      "en": "Just as Dark",
+      "zh": "一样深",
+      "hex": "#1B3F8B"
+    },
+    "title": {
+      "en": "Just as Dark",
+      "zh": "找一样深的"
+    },
+    "landscape": true,
+    "duration": 79.2,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/07-just-as-dark/song/song_coco07.mp3",
+    "cover": "series/coco-chameleon/07-just-as-dark/images/cover.jpg",
+    "poster": "series/coco-chameleon/07-just-as-dark/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 3.1,
+        "end": 10.1,
+        "en": "Just as dark! Just as dark!",
+        "zh": "找一样深的！"
+      },
+      {
+        "start": 10.1,
+        "end": 17.1,
+        "en": "Dark blue stone, dark blue stone, tap-tap!",
+        "zh": "深蓝石头，深蓝石头，嗒嗒！"
+      },
+      {
+        "start": 17.1,
+        "end": 20.6,
+        "en": "Coco is dark blue!",
+        "zh": "Coco 是深蓝！"
+      },
+      {
+        "start": 20.6,
+        "end": 24.1,
+        "en": "Is Coco light blue?",
+        "zh": "Coco 是浅蓝吗？"
+      },
+      {
+        "start": 24.1,
+        "end": 30.7,
+        "en": "No! Dark blue!",
+        "zh": "不是！深蓝！"
+      },
+      {
+        "start": 30.7,
+        "end": 37.4,
+        "en": "Just as dark! Just as dark!",
+        "zh": "找一样深的！"
+      },
+      {
+        "start": 37.4,
+        "end": 44.5,
+        "en": "Dark blue blueberry, dark blue blueberry, pop-pop!",
+        "zh": "深蓝蓝莓，深蓝蓝莓，啵啵！"
+      },
+      {
+        "start": 44.5,
+        "end": 50.3,
+        "en": "The same dark blue!",
+        "zh": "一样的深蓝！"
+      },
+      {
+        "start": 50.3,
+        "end": 54.8,
+        "en": "Are they just as dark?",
+        "zh": "它们一样深吗？"
+      },
+      {
+        "start": 54.8,
+        "end": 58.1,
+        "en": "Yes! The same!",
+        "zh": "是的！一样！"
+      },
+      {
+        "start": 58.1,
+        "end": 63.9,
+        "en": "Just as dark! Just as dark!",
+        "zh": "找一样深的！"
+      },
+      {
+        "start": 64.9,
+        "end": 76.2,
+        "en": "Can you find one just as dark?",
+        "zh": "你能找到一样深的吗？"
+      }
+    ],
+    "words": [
+      {
+        "en": "stone",
+        "zh": "石头",
+        "ipa": "/stoʊn/",
+        "start": 10.1,
+        "end": 17.1,
+        "image": "series/coco-chameleon/07-just-as-dark/images/word-stone.jpg",
+        "color": {
+          "en": "Dark blue",
+          "zh": "深蓝",
+          "hex": "#1B3F8B"
+        }
+      },
+      {
+        "en": "dark blue",
+        "zh": "深蓝",
+        "ipa": "/dɑːrk bluː/",
+        "start": 17.1,
+        "end": 37.4,
+        "image": "series/coco-chameleon/07-just-as-dark/images/card-dark-blue.jpg"
+      },
+      {
+        "en": "blueberry",
+        "zh": "蓝莓",
+        "ipa": "/ˈbluːˌber.i/",
+        "start": 37.4,
+        "end": 44.5,
+        "image": "series/coco-chameleon/07-just-as-dark/images/word-blueberry.jpg",
+        "color": {
+          "en": "Dark blue",
+          "zh": "深蓝",
+          "hex": "#1B3F8B"
+        }
+      }
+    ],
+    "spell": [
+      {
+        "w": "stone",
+        "zh": "石头",
+        "image": "series/coco-chameleon/07-just-as-dark/images/word-stone.jpg",
+        "start": 10.1,
+        "end": 17.1,
+        "lyric": "Dark blue stone, dark blue stone, tap-tap!"
+      }
+    ],
+    "game": true
+  },
+  {
+    "id": "coco-08",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 8,
+    "color": {
+      "en": "Warm and Cool",
+      "zh": "暖和冷",
+      "hex": "#D9A066"
+    },
+    "title": {
+      "en": "Warm Stone and Cool Ice Cube",
+      "zh": "暖石头和冷冰块"
+    },
+    "landscape": true,
+    "duration": 70.0,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/08-warm-cool/song/song_coco08.mp3",
+    "cover": "series/coco-chameleon/08-warm-cool/images/cover.jpg",
+    "poster": "series/coco-chameleon/08-warm-cool/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 3.5,
+        "end": 10.7,
+        "en": "Warm or cool? Warm or cool?",
+        "zh": "暖还是冷？"
+      },
+      {
+        "start": 10.7,
+        "end": 17.9,
+        "en": "Warm stone, warm stone, tap-tap!",
+        "zh": "暖暖的石头，暖暖的石头，嗒嗒！"
+      },
+      {
+        "start": 17.9,
+        "end": 21.0,
+        "en": "Coco feels warm!",
+        "zh": "Coco 暖暖的！"
+      },
+      {
+        "start": 21.0,
+        "end": 24.0,
+        "en": "Is Coco cool?",
+        "zh": "Coco 冷冷的吗？"
+      },
+      {
+        "start": 24.0,
+        "end": 28.6,
+        "en": "No! Warm!",
+        "zh": "不是！暖暖的！"
+      },
+      {
+        "start": 28.6,
+        "end": 36.0,
+        "en": "Warm or cool? Warm or cool?",
+        "zh": "暖还是冷？"
+      },
+      {
+        "start": 36.0,
+        "end": 43.1,
+        "en": "Cool ice cube, cool ice cube, clink-clink!",
+        "zh": "冷冷的冰块，冷冷的冰块，叮叮！"
+      },
+      {
+        "start": 43.1,
+        "end": 46.1,
+        "en": "Coco feels cool!",
+        "zh": "Coco 冷冷的！"
+      },
+      {
+        "start": 46.1,
+        "end": 49.0,
+        "en": "Is Coco warm?",
+        "zh": "Coco 暖暖的吗？"
+      },
+      {
+        "start": 49.0,
+        "end": 53.9,
+        "en": "No! Cool!",
+        "zh": "不是！冷冷的！"
+      },
+      {
+        "start": 53.9,
+        "end": 61.9,
+        "en": "Warm or cool? Warm or cool?",
+        "zh": "暖还是冷？"
+      },
+      {
+        "start": 62.5,
+        "end": 69.0,
+        "en": "Warm or cool?",
+        "zh": "暖还是冷？"
+      }
+    ],
+    "words": [
+      {
+        "en": "stone",
+        "zh": "石头",
+        "ipa": "/stoʊn/",
+        "start": 10.7,
+        "end": 17.9,
+        "image": "series/coco-chameleon/08-warm-cool/images/word-stone.jpg"
+      },
+      {
+        "en": "warm",
+        "zh": "暖",
+        "ipa": "/wɔːrm/",
+        "start": 17.9,
+        "end": 36.0,
+        "image": "series/coco-chameleon/08-warm-cool/images/card-warm.jpg"
+      },
+      {
+        "en": "ice cube",
+        "zh": "冰块",
+        "ipa": "/aɪs kjuːb/",
+        "start": 36.0,
+        "end": 43.1,
+        "image": "series/coco-chameleon/08-warm-cool/images/word-ice-cube.jpg"
+      },
+      {
+        "en": "cool",
+        "zh": "冷",
+        "ipa": "/kuːl/",
+        "start": 43.1,
+        "end": 62.5,
+        "image": "series/coco-chameleon/08-warm-cool/images/card-cool.jpg"
+      }
+    ],
+    "spell": [
+      {
+        "w": "stone",
+        "zh": "石头",
+        "image": "series/coco-chameleon/08-warm-cool/images/word-stone.jpg",
+        "start": 10.7,
+        "end": 17.9,
+        "lyric": "Warm stone, warm stone, tap-tap!"
+      },
+      {
+        "w": "warm",
+        "zh": "暖",
+        "image": "series/coco-chameleon/08-warm-cool/images/card-warm.jpg",
+        "start": 17.9,
+        "end": 36.0,
+        "lyric": "Coco feels warm!"
+      },
+      {
+        "w": "cool",
+        "zh": "冷",
+        "image": "series/coco-chameleon/08-warm-cool/images/card-cool.jpg",
+        "start": 43.1,
+        "end": 62.5,
+        "lyric": "Coco feels cool!"
+      }
+    ],
+    "game": true
+  },
+  {
+    "id": "coco-09",
+    "series": "coco-chameleon",
+    "unit": "集",
+    "no": 9,
+    "color": {
+      "en": "Review",
+      "zh": "复习",
+      "hex": "#8B5A2B"
+    },
+    "title": {
+      "en": "Coco Review One",
+      "zh": "Coco 进阶复习一"
+    },
+    "landscape": true,
+    "duration": 80.6,
+    "video": "",
+    "videoWide": "",
+    "audio": "series/coco-chameleon/09-review-one/song/song_coco09.mp3",
+    "cover": "series/coco-chameleon/09-review-one/images/cover.jpg",
+    "poster": "series/coco-chameleon/09-review-one/images/cover.jpg",
+    "lyrics": [
+      {
+        "start": 4.8,
+        "end": 13.7,
+        "en": "Brown or gray? Light or dark?",
+        "zh": "棕色还是灰色？浅还是深？"
+      },
+      {
+        "start": 13.7,
+        "end": 18.3,
+        "en": "Brown bear, brown bear, grr-grr!",
+        "zh": "棕熊，棕熊，嗷嗷！"
+      },
+      {
+        "start": 18.3,
+        "end": 22.3,
+        "en": "Coco is brown!",
+        "zh": "Coco 是棕色！"
+      },
+      {
+        "start": 22.3,
+        "end": 27.0,
+        "en": "Is Coco gray?",
+        "zh": "Coco 是灰色吗？"
+      },
+      {
+        "start": 27.0,
+        "end": 31.4,
+        "en": "No! Brown!",
+        "zh": "不是！棕色！"
+      },
+      {
+        "start": 31.4,
+        "end": 40.1,
+        "en": "Brown or gray? Light or dark?",
+        "zh": "棕色还是灰色？浅还是深？"
+      },
+      {
+        "start": 40.1,
+        "end": 49.1,
+        "en": "Light blue sky, light blue sky, whoosh-whoosh!",
+        "zh": "浅蓝天空，浅蓝天空，呼——！"
+      },
+      {
+        "start": 49.1,
+        "end": 53.3,
+        "en": "Coco is light blue!",
+        "zh": "Coco 是浅蓝！"
+      },
+      {
+        "start": 53.3,
+        "end": 57.9,
+        "en": "Is Coco dark blue?",
+        "zh": "Coco 是深蓝吗？"
+      },
+      {
+        "start": 57.9,
+        "end": 62.4,
+        "en": "No! Light blue!",
+        "zh": "不是！浅蓝！"
+      },
+      {
+        "start": 62.4,
+        "end": 70.8,
+        "en": "Brown or gray? Light or dark?",
+        "zh": "棕色还是灰色？浅还是深？"
+      },
+      {
+        "start": 70.8,
+        "end": 79.7,
+        "en": "Brown or gray? Light or dark?",
+        "zh": "棕色还是灰色？浅还是深？"
+      }
+    ],
+    "words": [
+      {
+        "en": "bear",
+        "zh": "熊",
+        "ipa": "/ber/",
+        "start": 13.7,
+        "end": 18.3,
+        "image": "series/coco-chameleon/09-review-one/images/word-bear.jpg",
+        "color": {
+          "en": "Brown",
+          "zh": "棕色",
+          "hex": "#8B5A2B"
+        }
+      },
+      {
+        "en": "brown",
+        "zh": "棕色",
+        "ipa": "/braʊn/",
+        "start": 18.3,
+        "end": 40.1,
+        "image": "series/coco-chameleon/09-review-one/images/card-brown.jpg"
+      },
+      {
+        "en": "sky",
+        "zh": "天空",
+        "ipa": "/skaɪ/",
+        "start": 40.1,
+        "end": 49.1,
+        "image": "series/coco-chameleon/09-review-one/images/word-sky.jpg",
+        "color": {
+          "en": "Light blue",
+          "zh": "浅蓝",
+          "hex": "#A9D3F5"
+        }
+      },
+      {
+        "en": "light blue",
+        "zh": "浅蓝",
+        "ipa": "/laɪt bluː/",
+        "start": 49.1,
+        "end": 70.8,
+        "image": "series/coco-chameleon/09-review-one/images/card-light-blue.jpg"
+      }
+    ],
+    "spell": [
+      {
+        "w": "bear",
+        "zh": "熊",
+        "image": "series/coco-chameleon/09-review-one/images/word-bear.jpg",
+        "start": 13.7,
+        "end": 18.3,
+        "lyric": "Brown bear, brown bear, grr-grr!"
+      },
+      {
+        "w": "brown",
+        "zh": "棕色",
+        "image": "series/coco-chameleon/09-review-one/images/card-brown.jpg",
+        "start": 18.3,
+        "end": 40.1,
+        "lyric": "Coco is brown!"
+      },
+      {
+        "w": "sky",
+        "zh": "天空",
+        "image": "series/coco-chameleon/09-review-one/images/word-sky.jpg",
+        "start": 40.1,
+        "end": 49.1,
+        "lyric": "Light blue sky, light blue sky, whoosh-whoosh!"
+      }
+    ],
+    "game": false
   }
 ];
 
@@ -3727,7 +4575,7 @@ module.exports = [
 window.__MP__.modules["data/version"] = function (require, module, exports) {
 // 自动生成，请勿手改：python3 tools/build_miniprogram_data.py
 // 打包进小程序的剧集版本；云端 data/catalog.json 比它新时用云端的
-module.exports = "2026-11-27T20:29:47Z";
+module.exports = "2026-12-13T04:25:52Z";
 
 };
 window.__MP__.modules["pages/favs/favs"] = function (require, module, exports) {
