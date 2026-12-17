@@ -29,4 +29,4 @@
 
 ## 网站专用改动（小程序里没有）
 
-- `v2/extra-books.js`：首页系列卡片最后加「咪咪和小刺猬 · 黄色雨伞 · 绘本 01」卡片，点开是 https://pomosherry-hue.github.io/Yellow-Umbrella/ 。`v2/index.html` 最后一行加载它。**重新从小程序生成 v2 后，要把这一行加回去。**
+- `v2/extra-books.js`：首页系列卡片最后加 12 本「咪咪和小刺猬」绘本卡片（绘本 01–12），点开都是 https://pomosherry-hue.github.io/Yellow-Umbrella/ 下的绘本。绘本文件只存在 `Yellow-Umbrella` 仓库，这里不放副本。`v2/index.html` 最后一行加载它。**重新从小程序生成 v2 后，要把这一行加回去。**

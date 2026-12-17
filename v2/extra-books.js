@@ -11,80 +11,80 @@
     },
     {
       host: '咪咪和小刺猬',
-      title: '蓝色海洋 · 绘本 02',
+      title: '蓝色的海洋 · 绘本 02',
       desc: '中英双语有声绘本',
       hex: '#2f7fc1',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/blue-ocean/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/blue-ocean/'
     },
     {
       host: '咪咪和小刺猬',
       title: '红苹果的秘密 · 绘本 03',
       desc: '中英双语有声绘本',
       hex: '#C8413A',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/red-apple/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/red-apple/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '绿色小花园 · 绘本 04',
+      title: '绿色的小花园 · 绘本 04',
       desc: '中英双语有声绘本',
       hex: '#5C9A4B',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/green-garden/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/green-garden/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '蝴蝶彩色翅膀 · 绘本 05',
+      title: '蝴蝶的彩色翅膀 · 绘本 05',
       desc: '中英双语有声绘本',
       hex: '#E08A2E',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/butterfly-wings/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/butterfly-wings/'
     },
     {
       host: '咪咪和小刺猬',
       title: '白雪真的只是白色吗 · 绘本 06',
       desc: '中英双语有声绘本',
       hex: '#A9C4DE',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/white-snow/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/white-snow/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '紫色黄昏 · 绘本 07',
+      title: '紫色的黄昏 · 绘本 07',
       desc: '中英双语有声绘本',
       hex: '#7B5AA6',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/purple-dusk/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/purple-dusk/'
     },
     {
       host: '咪咪和小刺猬',
       title: '寻找彩虹 · 绘本 08',
       desc: '中英双语有声绘本',
       hex: '#E2557B',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/rainbow-search/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/rainbow-search/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '湖水倒影 · 绘本 09',
+      title: '湖水里的另一个世界 · 绘本 09',
       desc: '中英双语有声绘本',
       hex: '#3E8C8A',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/lake-reflection/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/lake-reflection/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '温暖小屋 · 绘本 10',
+      title: '温暖的小屋 · 绘本 10',
       desc: '中英双语有声绘本',
       hex: '#D9822B',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/warm-cabin/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/warm-cabin/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '花儿音乐会 · 绘本 11',
+      title: '花儿们的音乐会 · 绘本 11',
       desc: '中英双语有声绘本',
       hex: '#D95C8A',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/flower-concert/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/flower-concert/'
     },
     {
       host: '咪咪和小刺猬',
-      title: '眼中的美丽世界 · 绘本 12',
+      title: '美丽的世界 · 绘本 12',
       desc: '中英双语有声绘本',
       hex: '#E0A526',
-      url: 'https://pomosherry-hue.github.io/mimi-web-member/beautiful-world/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/beautiful-world/'
     }
   ];
 
