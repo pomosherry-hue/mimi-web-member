@@ -3,8 +3,8 @@
 (function () {
   var BOOKS = [
     {
-      host: '小刺猬',
-      title: '黄色雨伞 · 绘本',
+      host: '咪咪和小刺猬',
+      title: '黄色雨伞 · 绘本 01',
       desc: '中英双语有声绘本',
       hex: '#E9B300',
       url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/'
