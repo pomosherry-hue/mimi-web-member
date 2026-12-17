@@ -26,3 +26,7 @@
 - `tools/gen_codes.py` 生成兑换码（输出在 `tools/out/`，不提交）
 - `SETUP.md` 上线步骤（云开发控制台怎么设置、怎么卖码）
 - `tests/` 本地测试：`bash tests/run.sh`
+
+## 网站专用改动（小程序里没有）
+
+- `v2/extra-books.js`：首页系列卡片最后加「小刺猬 · 黄色雨伞 · 绘本」卡片，点开是 https://pomosherry-hue.github.io/yellow-umbrella/ 。`v2/index.html` 最后一行加载它。**重新从小程序生成 v2 后，要把这一行加回去。**
