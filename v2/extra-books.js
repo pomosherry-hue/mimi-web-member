@@ -8,6 +8,13 @@
       desc: '中英双语有声绘本',
       hex: '#E9B300',
       url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '蓝色海洋 · 绘本 02',
+      desc: '中英双语有声绘本',
+      hex: '#2f7fc1',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/blue-ocean/'
     }
   ];
 
