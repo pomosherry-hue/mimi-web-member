@@ -15,6 +15,76 @@
       desc: '中英双语有声绘本',
       hex: '#2f7fc1',
       url: 'https://pomosherry-hue.github.io/mimi-web-member/blue-ocean/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '红苹果的秘密 · 绘本 03',
+      desc: '中英双语有声绘本',
+      hex: '#C8413A',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/red-apple/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '绿色小花园 · 绘本 04',
+      desc: '中英双语有声绘本',
+      hex: '#5C9A4B',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/green-garden/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '蝴蝶彩色翅膀 · 绘本 05',
+      desc: '中英双语有声绘本',
+      hex: '#E08A2E',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/butterfly-wings/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '白雪真的只是白色吗 · 绘本 06',
+      desc: '中英双语有声绘本',
+      hex: '#A9C4DE',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/white-snow/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '紫色黄昏 · 绘本 07',
+      desc: '中英双语有声绘本',
+      hex: '#7B5AA6',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/purple-dusk/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '寻找彩虹 · 绘本 08',
+      desc: '中英双语有声绘本',
+      hex: '#E2557B',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/rainbow-search/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '湖水倒影 · 绘本 09',
+      desc: '中英双语有声绘本',
+      hex: '#3E8C8A',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/lake-reflection/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '温暖小屋 · 绘本 10',
+      desc: '中英双语有声绘本',
+      hex: '#D9822B',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/warm-cabin/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '花儿音乐会 · 绘本 11',
+      desc: '中英双语有声绘本',
+      hex: '#D95C8A',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/flower-concert/'
+    },
+    {
+      host: '咪咪和小刺猬',
+      title: '眼中的美丽世界 · 绘本 12',
+      desc: '中英双语有声绘本',
+      hex: '#E0A526',
+      url: 'https://pomosherry-hue.github.io/mimi-web-member/beautiful-world/'
     }
   ];
 
