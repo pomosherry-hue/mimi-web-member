@@ -7,7 +7,7 @@
       title: '黄色雨伞 · 绘本',
       desc: '中英双语有声绘本',
       hex: '#E9B300',
-      url: 'https://pomosherry-hue.github.io/yellow-umbrella/'
+      url: 'https://pomosherry-hue.github.io/Yellow-Umbrella/'
     }
   ];
 
