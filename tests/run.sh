@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 [ -d node_modules/jsdom ] || npm install --silent
-for f in ../js/*.js ../cloudfunctions/redeem/*.js; do node --check "$f"; done
+for f in ../v2/app.js ../v2/runtime.js ../js/*.js ../cloudfunctions/redeem/*.js; do node --check "$f"; done
 echo "syntax ok"
-node --test redeem.test.js frontend.test.js storage-rule.test.js
+node --test redeem.test.js frontend.test.js storage-rule.test.js storybooks.test.js
 python3 gen_codes.test.py
