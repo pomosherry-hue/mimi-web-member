@@ -1217,7 +1217,7 @@ Page({
   render() {
     const f = this.data.filter;
     const sid = this.data.seriesId || store.currentSeriesId();
-    const tip = sid === 'doudou-oops'
+    const tip = store.seriesEpisodes(sid).some(ep => ep.pages && ep.pages.length)
       ? '点卡片听单词发音 · 长按去看这本绘本'
       : ('点卡片听歌里唱这个词的那一句 · 长按' + (AUDIO_ONLY ? '听整首歌' : '看整集动画'));
     this.setData({ tip });
