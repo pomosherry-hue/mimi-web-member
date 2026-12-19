@@ -506,13 +506,11 @@ Page({
   applyHeader() {
     const s = store.series.find((x) => x.id === this.data.seriesId) || store.currentSeries();
     const header = store.headerOf(s);
-    this.setData({ header });
+    // Resolve the media path before the first render to avoid a request under /v2/series/.
     if (header.avatar && header.avatar.charAt(0) !== '/') {
-      const path = (s && s.avatar) || header.avatar;
-      media.resolve([path]).then((u) => {
-        if (this.data.seriesId === (s && s.id) && u[path]) this.setData({ 'header.avatar': u[path] });
-      });
+      header.avatar = media.get(header.avatar) || '/images/mimi.jpg';
     }
+    this.setData({ header });
   },
 
   onLoad(options) {
