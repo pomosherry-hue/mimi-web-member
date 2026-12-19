@@ -400,7 +400,7 @@
         if (t) {
           var horizontal = el.classList.contains('wx-scroll-x');
           if (horizontal) el.scrollTo({ left: t.offsetLeft - el.offsetLeft, behavior: 'smooth' });
-          else el.scrollTo({ top: t.offsetTop - el.offsetTop, behavior: 'smooth' });
+          else el.scrollTo({ top: el.scrollTop + t.getBoundingClientRect().top - el.getBoundingClientRect().top, behavior: 'smooth' });
         }
       }
     });

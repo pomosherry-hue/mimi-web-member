@@ -56,10 +56,7 @@ test('Hedgehog import separates pages from words and preserves all other episode
 
 for (const [books, count] of [[doudou,83], [hedgehog,80]]) {
   const manifest = local('series/' + books[0].series + '/words/vocabulary.json');
-  test(books[0].series + ' matches the vocabulary manifest and standalone audio', {
-    skip: books === hedgehog && !fs.existsSync(manifest) && books.every(e => !e.pages)
-      ? 'Awaiting original Hedgehog bundle' : false
-  }, () => {
+  test(books[0].series + ' matches the vocabulary manifest and standalone audio', () => {
     const data = JSON.parse(fs.readFileSync(manifest, 'utf8'));
     if (books === hedgehog) assert.deepEqual(prepare(episodes, data.books), episodes);
     const words = books.flatMap(e => e.words);
