@@ -30,5 +30,6 @@
 ## 网站和小程序
 
 - `v2/` 由 mimi-color-songs 的 `tools/build_web.py` 从小程序生成，页面和小程序一样，不要手改；首页的「小刺猬色彩绘本」就是小程序里的同一个系列。
+- 「豆豆闯祸记」的 83 个单词在 `series/doudou-oops/words/`（`vocabulary.json` 和单独的单词发音）。播放时绘本仍按 8 页翻，图上的标签、侧栏「本集单词」和底部单词卡都能点开发音。
 - 「豆豆闯祸记」12 本现在**只在网站**上（mimi-color-songs 的 `web-extra/doudou-oops.json`，由 `tools/build_doudou_data.py` 生成），放在 Sing with Lulu 和小刺猬中间；小程序还没有，要上线时把它移进小程序目录再上传 catalog.json，并把 `series/doudou-oops/` 上传到云存储。
 - 腾讯云存储的公开地址在网页上打不开（403），网页会改用本仓库里的备份：`series/doudou-oops/`、`series/little-hedgehog/`（后者由 `tools/build_hedgehog_web_backup.py` 从 Yellow-Umbrella 生成）。
